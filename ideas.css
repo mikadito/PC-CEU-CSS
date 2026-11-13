@@ -1,0 +1,45 @@
+*::before,
+*::after { box-sizing: border-box; }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', sans-serif;
+}
+
+.hero-imagen {
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    padding: clamp(1.5rem, 5vw, 4rem);
+    color: white;
+   
+    background: linear-gradient(90deg, #1b263b 0%, #415a77 50%, #e0e1dd 100%);
+}
+
+.hero-imagen div {
+    max-width: 650px;
+}
+
+.hero-imagen h1 {
+    font-size: clamp(2rem, 5vw, 4rem);
+    line-height: 1.1;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.hero-imagen p {
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.hero-imagen a {
+    display: inline-block;
+    padding: .8rem 1rem;
+    color: #0f172a;
+    background: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.9rem;
+}

@@ -1,0 +1,36 @@
+/* css/estilos.css */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+ 
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: rgb(0, 0, 0);
+  background: #f3f4f6;
+  line-height: 1.6;
+}
+.contenedor {
+  width: min(90%, 1100px);
+  margin-inline: auto;
+}
+
+h1 {
+    color:#215194;
+    font-size: 36px;
+}
+ p{
+    font-size: 18px;
+ }
+
+ ul {
+    background: white;
+    padding:2.5rem 5.5rem; 
+ }
+
+ button {
+    background:green;
+    color:white;
+    padding: 1rem 1rem;
+    border-radius: 18px;
+ }

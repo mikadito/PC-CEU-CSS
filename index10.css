@@ -1,0 +1,69 @@
+/* css/estilos.css */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+.formulario{
+*{
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #f2f2f7;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.contenedor{
+    margin-inline: auto;
+}
+
+.formulario{
+    display: grid;
+    gap: .8rem;
+    max-width: 520px;
+    margin: auto;
+    padding: 1.5rem;
+    background: white;
+    border-radius: 12px;
+}
+
+.formulario label{
+    display: grid;
+    gap: .4rem;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea{
+    width: 100%;
+    padding: .7rem;
+    font: inherit;
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+}
+
+.formulario textarea{
+    resize: vertical;
+    min-height: 120px;
+}
+
+.formulario input:focus,
+.formulario select:focus,
+.formulario textarea:focus{
+    outline: none;
+    border-color: #2563eb;
+}
+
+.botones{
+    display: flex;
+    gap: .5rem;
+}
+
+.botones button{
+    padding: .4rem .8rem;
+    border: 1px solid #999;
+    background
+ }

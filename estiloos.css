@@ -1,0 +1,43 @@
+/* css/estilos.css */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color:#f5f5f5;
+    padding:20px;
+}
+
+.contenedor{
+    max-width:900px;
+    margin:auto;
+}
+
+.card{
+    background:white;
+    padding:2rem;
+    margin-bottom:1.2rem;
+    border-radius:10px;
+    box-shadow: 0 8px 8px rgba(85, 78, 78, 0.1);
+}
+
+.card h2{
+    font-size:18px;
+    color:#1f2937;
+    margin-bottom:20px;
+}
+
+.card p{
+    font-size:14px;
+    color:#333b46;
+}
+
+.destacado{
+    border:2px solid #4285f4;
+}

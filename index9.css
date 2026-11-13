@@ -1,0 +1,47 @@
+/* css/estilos.css */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+  background: #f3f4f6;
+  line-height: 1.6;
+}
+.contenedor {
+  width: min(90%, 1100px);
+  margin-inline: auto;
+}
+.formulario {
+  display: grid;
+  gap: 1rem;
+  max-width: 420px;
+  padding: 1.5rem;
+  background: white;
+}
+.formulario label {
+  display: grid;
+  gap: .4rem;
+}
+.formulario input:not([type="checkbox"]) {
+  padding: .7rem;
+  border: 1px solid #94a3b8;
+  border-radius: 5px;
+}
+.formulario input:focus {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+.formulario input:required {
+  border-left: 4px solid #f59e0b;
+}
+.formulario input:valid {
+  border-color: #16a34a;
+}
+.formulario input:invalid:not(:focus):not(:placeholder-shown) {
+  border-color: #dc2626;
+}
+.formulario input[type="checkbox"]:checked {
+  accent-color: #15803d;
+}

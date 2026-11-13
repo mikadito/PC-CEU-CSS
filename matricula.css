@@ -1,0 +1,97 @@
+/* Estilos generales */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: Arial, sans-serif;
+    color: #182435;
+    background: #f3f4f6;
+    line-height: 1.6;
+}
+
+.contenedor {
+    width: min(90%, 800px);
+    margin-inline: auto;
+    padding: 2rem 0;
+}
+
+.formulario {
+    display: grid;
+    gap: 1.5rem;
+    max-width: 100%;
+    padding: 2rem;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.formulario h2 {
+    margin: 0 0 0.5rem 0;
+    font-size: 2rem;
+}
+
+.formulario label {
+    display: grid;
+    gap: .4rem;
+    font-weight: 500;
+}
+
+.formulario input[type="text"],
+.formulario input[type="email"],
+.formulario select {
+    padding: .7rem;
+    border: 1px solid #94a3b8;
+    border-radius: 5px;
+    font-size: 1rem;
+    background-color: #fff;
+}
+
+.formulario input:focus,
+.formulario select:focus {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+}
+
+.grupo_modalidad {
+    display: grid;
+    gap: .4rem;
+}
+
+.opciones-radio {
+    display: flex;
+    gap: 2rem;
+}
+
+.opciones-radio label {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: .5rem;
+    font-weight: normal;
+    cursor: pointer;
+}
+.formulario button[type="submit"] {
+    padding: 0.6rem 1.2rem;
+    background-color: #f3f4f6;
+    border: 1px solid #94a3b8;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.checkbox-label {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    gap: .5rem;
+    font-weight: normal !important;
+    cursor: pointer;
+}
+.formulario button[type="submit"] {
+    background-color: #e5e7eb;
+}

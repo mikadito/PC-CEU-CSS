@@ -1,0 +1,16 @@
+/* css/estilos.css */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+ 
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+  background: #f3f4f6;
+  line-height: 1.6;
+}
+.contenedor {
+  width: min(90%, 1100px);
+  margin-inline: auto;
+}

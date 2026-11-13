@@ -1,0 +1,61 @@
+/* css/estilos.css */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+ body {
+  margin: 0;
+  font-family:Arial, Helvetica, sans-serif;
+  color: #1f2937;
+  background: #f3f4f6;
+  line-height: 2;
+}
+/* Configuración general y reseteo */
+*::before,
+*::after { box-sizing: border-box; }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', sans-serif;
+}
+
+/* Estilo principal de la sección de portada (Hero) */
+.hero-imagen {
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    padding: clamp(1.5rem, 5vw, 4rem);
+    color: white;
+    background: linear-gradient(90deg, #0f172aee, #0f172a22), url('../img/portada.jpg') center/cover no-repeat;
+}
+
+/* Caja de contenido interior */
+.hero-imagen div {
+    max-width: 650px;
+}
+
+/* Estilo para el título principal */
+.hero-imagen h1 {
+    font-size: clamp(2rem, 5vw, 4rem);
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+}
+
+/* Estilo para el pequeño texto superior ("BIENVENIDO") */
+.hero-imagen p {
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+/* Estilo para el botón (enlace) */
+.hero-imagen a {
+    display: inline-block;
+    padding: .8rem 1.2rem;
+    color: #0f172a;
+    background: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
