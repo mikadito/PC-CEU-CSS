@@ -1,0 +1,28 @@
+@startuml sacardinero
+'cliente pide realizar un retiro
+:Cliente solicita retirar dinero;
+' Solicita al cliente la cantidad de dinero que desea sacar
+:Ingresar monto a retirar;
+' Condicional que evalúa si la cuenta del cliente está activa
+if (¿Cuenta activa?) then (si)
+' Consulta el saldo actual en la cuenta
+ :Verificar saldo disponible;
+ ' Condicional que comprueba si el saldo cubre el monto solicitado
+ if (¿Saldo suficiente?) then (si)
+ ' Resta el monto retirado
+ :Descontar monto de la cuenta;
+ :Entregar dinero en efectivo;
+ :Generar comprobante de retiro;
+else (no)
+' Muestra un mensaje de error por falta de saldo
+ :Mostrar error "Saldo insuficiente";
+ ' Cierra la comprobación de saldo suficiente
+ endif 
+ ' Muestra un mensaje de error indicando el estado no operativo de la cuenta
+else (no) 
+ :Mostrar error "Cuenta bloqueada o inactiva";
+ endif 
+' Marca el punto final del flujo del diagrama
+ stop 
+ ' Finaliza el bloque del diagrama
+ @enduml  

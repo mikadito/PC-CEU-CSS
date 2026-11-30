@@ -1,0 +1,80 @@
+@startuml banco
+
+' Define la clase Banco
+class Banco {
+' Atributo privado con el nombre del banco
+  - nombre: String
+  ' Atributo privado con la lista de clientes del banco
+  - clientes: List<Cliente>
+
+  ' Constructor qwe recibe el nombre del banco
+  + Banco(nombre: String)
+
+  '  añade un cliente a la lista
+  + agregarCliente(cliente: Cliente): void
+
+  ' busca y devuelve un cliente por su DNI
+  + buscarCliente(dni: String): Cliente
+
+  ' Se transfiere un monto de una cuenta a otra y muestra si tuvo éxito
+  + transferir(origen: Cuenta, destino: Cuenta, monto: double): boolean
+}
+
+' Define la clase Cliente
+class Cliente {
+ ' Atributo privado con el nombre del cliente
+  - nombre: String
+
+  ' Atributo privado con el DNI del cliente
+  - dni: String
+
+  ' Atributo privado con la lista de cuentas del cliente
+  - cuentas: List<Cuenta>
+
+  ' Constructor que inicializa nombre y DNI del cliente
+  + Cliente(nombre: String, dni: String)
+  + abrirCuenta(cuenta: Cuenta): void
+
+  ' muestra la lista de cuentas del cliente
+  + getCuentas(): List<Cuenta>
+}
+
+' Define la clase Cuenta
+class Cuenta {
+  - numeroCuenta: String
+  - saldo: double
+  - movimientos: List<Movimiento>
+  ' Constructor que crea la cuenta con número y saldo inicial
+  + Cuenta(numeroCuenta: String, saldoInicial: double)
+
+  ' suma un monto al saldo de la cuenta
+  + ingresar(monto: double): void
+
+  ' resta un monto si hay saldo suficiente y devuelve true/false
+  + retirar(monto: double): boolean
+
+  ' muestra el saldo disponible
+  + consultarSaldo(): double
+}
+
+' Define la clase Movimiento
+class Movimiento {
+    ' Atributo con la fecha en que ocurrió el movimiento
+  - fecha: LocalDate
+
+  ' Atributo con el tipo de operación 
+  - tipo: String
+  - monto: double
+  ' Constructor público que crea un movimiento con su tipo y monto
+  + Movimiento(tipo: String, monto: double)
+
+  + toString(): String
+}
+' un Banco (1) tiene de 0 a muchos Clientes *
+Banco "1" o-- "0..*" Cliente : tiene >
+' un cliente posee 1 o mas cuentas
+Cliente "1" o-- "1..*" Cuenta : posee >
+'una cuenta registra de 0 a muchos Movimientos
+Cuenta "1" *-- "0..*" Movimiento : registra >
+
+@enduml
